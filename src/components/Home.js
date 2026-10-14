@@ -14,7 +14,7 @@ const Home = () => {
         "Backend Developer",
         "Frontend Developer",
         "Competitive programmer",
-        "Content Creater"
+        // "Content Creater"
       ],
       typeSpeed: 10,
       backSpeed: 10,
@@ -45,7 +45,7 @@ const Home = () => {
         </h1>
 
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-blue-500">
-          Vinil Dongri
+          Vineel Dongri
         </h1>
 
         <p className="text-lg text-gray-600 dark:text-gray-300">

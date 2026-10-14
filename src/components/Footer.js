@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="container mx-auto flex justify-between items-center">
         {/* Footer Text */}
         <div className="footer-text text-center sm:text-left">
-          <p>&copy; 2025 by Dongri Vinil | All Rights Reserved</p>
+          <p>&copy; 2026 by Dongri Vinil | All Rights Reserved</p>
         </div>
 
         {/* Footer Icon (Scroll to Top) */}
