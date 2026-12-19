@@ -1,8 +1,21 @@
 {
-  "short_name": "Portfolio",
-  "name": "Dongri Vinil | Fullstack and Android Developer",
-  "start_url": ".",
+  "short_name": "Vineel Dongri",
+  "name": "Vineel Dongri (Vinil Dongri) | Full Stack & Android Developer",
+  "description": "Portfolio of Vineel Dongri, Full Stack Web & Android Developer from Hyderabad, Telangana, studying at AVN Institute of Engineering & Technology and founder of Yandu.",
+  "start_url": "/",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#1C3D63",
+  "background_color": "#F8F3E8",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
 }
