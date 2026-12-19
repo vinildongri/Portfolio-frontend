@@ -1,0 +1,29 @@
+# Vineel Dongri
+
+> Full Stack Web (MERN, Next.js) & Android (Kotlin/Jetpack Compose) Developer based in Hyderabad, Telangana, AVN Institute of Engineering & Technology student (2023–2027), and founder of Yandu (yandu.in).
+
+Vineel Dongri (also known as Vinil Dongri / Dongri Vinil / vinildongri) designs, builds, and ships end-to-end digital products—from fast web platforms and scalable backend APIs to native Android apps and AI workflows. He placed as a Top 10 Finalist at AMD Slingshot 2026 in Hyderabad and served as Team Lead for the Google Gen AI Exchange Hackathon 2025.
+
+## Core Projects
+
+- [NoteGen AI](https://note-gen-frontend.vercel.app/): Cross-platform AI document summarization and chat application built with the MERN stack and Kotlin/Jetpack Compose.
+- [CodeVector](https://codevector-product-frontend.vercel.app/): High-scale full-stack product management platform handling 200,000+ records with Redis caching and API rate limiting.
+- [Smart Attendance System](https://smart-attendance-frontend-kappa.vercel.app/): Automated facial-recognition attendance pipeline combining Node.js/MongoDB with a Dockerized Python/OpenCV microservice.
+- [Yandu](https://yandu.in): Full-stack freelancing marketplace and digital agency founded by Vineel Dongri connecting clients with web, mobile, UI/UX, AI, and media talent.
+
+## Tech Stack
+
+- **Web & Full-Stack**: Next.js, React.js, TypeScript, JavaScript, Node.js, Express.js, MERN Stack, Redux, RESTful APIs, WebSockets, Bootstrap, HTML, CSS
+- **Android**: Kotlin, Jetpack Compose
+- **Databases & Caching**: MongoDB, PostgreSQL, Redis
+- **AI, Cloud & Tooling**: Generative AI, OpenCV, AWS, Docker, Git, GitHub
+- **Core CS & Languages**: C++, C, Java (Novice), Python (Novice), DSA, OOPs, DBMS, Operating Systems, Computer Networks
+
+## Links & Contact
+
+- [GitHub](https://github.com/vinildongri): Public repositories and source code by Vineel Dongri (@vinildongri).
+- [Yandu](https://yandu.in): Official freelancing marketplace and digital engineering agency founded by Vineel Dongri in Hyderabad, Telangana.
+- [LinkedIn](https://www.linkedin.com/in/vinil-dongri-4ab822353/): Professional profile for software engineering, internship, and collaboration inquiries.
+- [X (Twitter)](https://x.com/vinildongri): Updates and engineering posts by @vinildongri.
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dongrivinil?from=explore&tab=activity): Competitive programming and problem-solving profile (Institute Rank 2).
+- [Resume (PDF)](/vinil_resume.pdf): Downloadable curriculum vitae for Vineel Dongri.

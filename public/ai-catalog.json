@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "generatedFor": "ai-agentic-discovery",
+  "profile": {
+    "name": "Vineel Dongri",
+    "alternateNames": ["Vinil Dongri", "Dongri Vinil", "vinildongri"],
+    "role": "Full Stack Web & Android Developer | Founder of Yandu",
+    "summary": "Vineel Dongri (Vinil Dongri) is a Full Stack Web and Android Developer based in Hyderabad, Telangana, and the founder of Yandu (yandu.in). He designs, builds, and ships end-to-end digital products—from fast web platforms and scalable backend APIs to native Android apps—turning ideas into production-ready software.",
+    "location": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India"
+    },
+    "education": {
+      "degree": "B.Tech in Computer Science & Engineering",
+      "institution": "AVN Institute of Engineering & Technology (AVNIET)",
+      "period": "2023–2027",
+      "location": "Hyderabad, Telangana, India"
+    },
+    "highlights": [
+      "Founder of Yandu (yandu.in)",
+      "Top 10 Finalist, AMD Slingshot 2026 (Hyderabad)",
+      "Team Lead, Google Gen AI Exchange Hackathon 2025",
+      "First Place Team Lead, Mind Marathon (AVNIET, 2024)",
+      "GeeksforGeeks Institute Rank 2"
+    ],
+    "coreFocus": [
+      "Next.js",
+      "MERN Stack",
+      "TypeScript",
+      "PostgreSQL",
+      "Kotlin (Jetpack Compose)"
+    ],
+    "techStack": {
+      "web": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "Redux",
+        "REST APIs",
+        "WebSockets",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      "android": ["Kotlin", "Jetpack Compose"],
+      "databasesAndCaching": ["MongoDB", "PostgreSQL", "Redis"],
+      "aiCloudAndTools": [
+        "Generative AI",
+        "OpenCV",
+        "AWS",
+        "Docker",
+        "Git",
+        "GitHub"
+      ]
+    },
+    "venture": {
+      "name": "Yandu",
+      "url": "https://www.yandu.in/",
+      "founded": "2024",
+      "description": "Full-stack freelancing marketplace and digital agency connecting clients with web, mobile, UI/UX, AI, and media talent."
+    }
+  },
+  "coreProjects": [
+    {
+      "rank": 1,
+      "name": "NoteGen AI",
+      "url": "https://note-gen-frontend.vercel.app/",
+      "category": "AI & Cross-Platform App",
+      "description": "Cross-platform AI document summarization and chat app (MERN + Kotlin/Jetpack Compose)."
+    },
+    {
+      "rank": 2,
+      "name": "CodeVector",
+      "url": "https://codevector-product-frontend.vercel.app/",
+      "category": "Full-Stack Web Platform",
+      "description": "High-scale product management platform handling 200,000+ records with Redis caching and API rate limiting."
+    },
+    {
+      "rank": 3,
+      "name": "Smart Attendance System",
+      "url": "https://smart-attendance-frontend-kappa.vercel.app/",
+      "category": "Computer Vision & Microservices",
+      "description": "Automated facial-recognition attendance pipeline combining Node.js/MongoDB with a Dockerized Python/OpenCV microservice."
+    },
+    {
+      "rank": 4,
+      "name": "Yandu",
+      "url": "https://www.yandu.in/",
+      "category": "Freelancing Marketplace & Agency",
+      "description": "Full-stack freelancing marketplace and digital agency connecting clients with web, mobile, and media talent."
+    }
+  ],
+  "contact": {
+    "contactPath": "/contact",
+    "resumePath": "/vinil_resume.pdf",
+    "llmsTxtPath": "/llms.txt",
+    "webMcpTool": {
+      "name": "contact_vineel_dongri",
+      "description": "Send a freelance project, internship, full-time engineering, or collaboration inquiry directly to Vineel Dongri."
+    },
+    "socialLinks": {
+      "yandu": "https://www.yandu.in/",
+      "github": "https://github.com/vinildongri",
+      "linkedin": "https://www.linkedin.com/in/vinil-dongri-4ab822353/",
+      "x": "https://x.com/vinildongri",
+      "geeksforgeeks": "https://www.geeksforgeeks.org/profile/dongrivinil?from=explore&tab=activity"
+    }
+  }
+}

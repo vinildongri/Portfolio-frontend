@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+@layer utilities {
+  .paper-canvas {
+    background-color: #f8f3e8;
+    background-image:
+      radial-gradient(circle at 18% 20%, rgba(246, 211, 148, 0.16), transparent 45%),
+      radial-gradient(circle at 82% 78%, rgba(164, 198, 224, 0.14), transparent 48%),
+      linear-gradient(180deg, #faf6ec 0%, #f5efe1 100%);
+  }
+
+  .dark .paper-canvas {
+    background-color: #14161a;
+    background-image:
+      radial-gradient(circle at 18% 20%, rgba(217, 155, 78, 0.08), transparent 45%),
+      radial-gradient(circle at 82% 78%, rgba(79, 134, 198, 0.1), transparent 48%),
+      linear-gradient(180deg, #16181d 0%, #111318 100%);
+  }
+
+  .paper-canvas-alt {
+    background-color: #f2ebdd;
+    background-image:
+      radial-gradient(circle at 82% 18%, rgba(246, 211, 148, 0.14), transparent 45%),
+      radial-gradient(circle at 15% 82%, rgba(198, 123, 102, 0.08), transparent 46%),
+      linear-gradient(180deg, #f4ede0 0%, #ede4d3 100%);
+  }
+
+  .dark .paper-canvas-alt {
+    background-color: #171a20;
+    background-image:
+      radial-gradient(circle at 82% 18%, rgba(79, 134, 198, 0.08), transparent 45%),
+      radial-gradient(circle at 15% 82%, rgba(198, 123, 102, 0.07), transparent 46%),
+      linear-gradient(180deg, #181b21 0%, #13161b 100%);
+  }
+
+  .paper-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+  }
+
+  .crayon-hatch-bar {
+    background-color: #ebe4d6;
+    background-image: repeating-linear-gradient(
+      -35deg,
+      rgba(95, 87, 76, 0.1) 0px,
+      rgba(95, 87, 76, 0.1) 1.5px,
+      transparent 1.5px,
+      transparent 5px
+    );
+  }
+
+  .dark .crayon-hatch-bar {
+    background-color: #232730;
+    background-image: repeating-linear-gradient(
+      -35deg,
+      rgba(255, 255, 255, 0.06) 0px,
+      rgba(255, 255, 255, 0.06) 1.5px,
+      transparent 1.5px,
+      transparent 5px
+    );
+  }
+
+  .crayon-card {
+    background-color: #faf6ec;
+    border: 1px solid #7e766a;
+    border-radius: 8px;
+    box-shadow: 3px 3px 0 rgba(74, 67, 57, 0.12);
+  }
+
+  .dark .crayon-card {
+    background-color: #1b1f27;
+    border-color: #4b5563;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.35);
+  }
+
+  .crayon-chip {
+    background-color: #faf6ec;
+    border: 1px solid #8e8475;
+    border-radius: 6px;
+    box-shadow: 2px 2px 0 rgba(74, 67, 57, 0.1);
+  }
+
+  .dark .crayon-chip {
+    background-color: #20252f;
+    border-color: #4b5563;
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
+  }
+
+  .crayon-btn-blue {
+    background-color: #3a72ae;
+    background-image:
+      repeating-linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0.08) 0px,
+        rgba(255, 255, 255, 0.08) 2px,
+        transparent 2px,
+        transparent 6px
+      ),
+      linear-gradient(180deg, #437dbb 0%, #32649a 100%);
+    box-shadow: 2px 2px 0 rgba(30, 58, 95, 0.25);
+  }
+
+  .crayon-btn-orange {
+    background-color: #e67817;
+    background-image:
+      repeating-linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0.1) 0px,
+        rgba(255, 255, 255, 0.1) 2px,
+        transparent 2px,
+        transparent 6px
+      ),
+      linear-gradient(180deg, #f08926 0%, #d86a10 100%);
+    box-shadow: 3px 3px 0 rgba(145, 67, 10, 0.28);
+  }
+
+  .crayon-btn-paper {
+    background-color: #f3ede0;
+    background-image: repeating-linear-gradient(
+      -30deg,
+      rgba(120, 110, 96, 0.05) 0px,
+      rgba(120, 110, 96, 0.05) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+    box-shadow: 2px 2px 0 rgba(62, 56, 48, 0.12);
+  }
+
+  .dark .crayon-btn-paper {
+    background-color: #20242c;
+    background-image: none;
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35);
+  }
+
+  .crayon-sketch-frame {
+    box-shadow:
+      0 14px 30px -16px rgba(45, 38, 28, 0.28),
+      inset 0 0 0 1px rgba(107, 97, 84, 0.45);
+  }
+}
